@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy / 隐私政策 — DocCloak Local</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; --border:#334155; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; padding:32px 16px; }
+    .wrap { max-width:820px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:36px 40px; }
+    h1 { margin:0 0 8px; font-size:26px; color:#fff; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+    h2 { margin:28px 0 10px; font-size:18px; color:var(--accent); border-bottom:1px solid var(--border); padding-bottom:6px; }
+    p, li { color:#e2e8f0; font-size:15px; }
+    ul { padding-left:20px; }
+    .badge { display:inline-block; background:rgba(16,185,129,.15); color:var(--accent); border:1px solid rgba(16,185,129,.4); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:16px; }
+    .divider { margin:40px 0; border:none; border-top:1px dashed var(--border); }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">100% Local Processing · Zero Data Collection / 纯本地处理 · 零数据收集</span>
+    <h1>DocCloak Local 隐私政策 / Privacy Policy</h1>
+    <div class="meta">Effective Date / 生效日期：2026-12-30 &nbsp;|&nbsp; <a href="./index.html">返回首页 / Back to Home</a></div>
+
+    <h2>中文版隐私政策</h2>
+    <p><strong>DocCloak Local</strong>（以下简称“本扩展”）是一款纯本地运行的文档与 AI 对话隐私脱敏浏览器扩展。我们奉行“零数据收集（Zero Data Collection）”原则：</p>
+    <ul>
+      <li><strong>完全本地处理、零网络上传</strong>：您选择的 <code>.docx</code>、<code>.xlsx</code>、<code>.csv</code> 文档以及网页输入框内的敏感文本，100% 在您本机的浏览器沙盒内存中完成脱敏替换与还原。本扩展<strong>不会向任何开发者服务器或第三方接口发送、上传或同步您的任何文件内容、聊天文本或替换对照表</strong>。</li>
+      <li><strong>零个人身份信息收集</strong>：本扩展不要求注册账号，不收集您的姓名、邮箱、IP 地址、浏览历史或使用遥测数据（Analytics / Telemetry）。</li>
+      <li><strong>本地存储说明</strong>：本扩展仅使用浏览器内置的 <code>chrome.storage.local</code> 在您的设备本地保存界面语言偏好、您主动添加的自定义脱敏词库及离线授权状态；临时脱敏映射表仅存放在内存/会话存储（<code>chrome.storage.session</code>）中，关闭浏览器后自动销毁。</li>
+      <li><strong>网页权限最小化</strong>：本扩展仅在您主动点击脱敏/还原按钮时，读取并替换受支持的 AI 聊天网页（如 DeepSeek、Kimi、豆包、元宝、通义千问、ChatGPT、Claude、Gemini）当前输入框或回复区域的文本内容，绝不在后台监听或收集其他网页信息。</li>
+      <li><strong>数据出售与共享承诺</strong>：我们不收集用户数据，因此绝不存在向任何第三方出售、出租或共享用户数据的行为。</li>
+    </ul>
+
+    <hr class="divider" />
+
+    <h2>English Privacy Policy</h2>
+    <p><strong>DocCloak Local</strong> ("the Extension") is an offline-first privacy anonymization extension for Microsoft Edge and Google Chrome. We strictly adhere to a <strong>Zero Data Collection</strong> architecture:</p>
+    <ul>
+      <li><strong>100% Local On-Device Processing</strong>: All <code>.docx</code>, <code>.xlsx</code>, <code>.csv</code> file scrubbing, text anonymization, and placeholder restoration happen exclusively inside your local browser sandbox. The Extension makes <strong>zero network requests</strong> to developer servers and never uploads, logs, or transmits your documents, chat prompts, or replacement mappings.</li>
+      <li><strong>No Personal Data or Telemetry Collected</strong>: We do not require user accounts, and we do not collect personally identifiable information (PII), browsing history, IP addresses, or analytics/telemetry data.</li>
+      <li><strong>Local Storage Only</strong>: The Extension uses browser-native <code>chrome.storage.local</code> solely on your device to remember your UI language preference, user-defined custom terms, and offline license activation status. Session anonymization mappings are kept in volatile session storage (<code>chrome.storage.session</code>) and are automatically cleared when you close the browser.</li>
+      <li><strong>Minimal Host Permissions</strong>: Access to supported AI chat domains (ChatGPT, Claude, Gemini, DeepSeek, Kimi, Doubao, Yuanbao, Qwen) is used strictly when you click the Cloak or Unmask button to anonymize your prompt or restore placeholders in AI responses locally in your tab.</li>
+      <li><strong>Limited Use Compliance</strong>: Because DocCloak Local does not collect or transmit any user data, no user data is ever sold, transferred, or used for advertising, profiling, or creditworthiness.</li>
+    </ul>
+
+    <h2>联系方式 / Contact</h2>
+    <p>如对本隐私政策有任何疑问，请通过官方支持页面提交反馈：<a href="https://github.com/hectorzhang2810-ux/doccloak-site/issues">GitHub Support Issues</a>。<br/>
+    If you have any questions regarding this Privacy Policy, please reach out via our official support tracker: <a href="https://github.com/hectorzhang2810-ux/doccloak-site/issues">GitHub Support Issues</a>.</p>
+  </main>
+</body>
+</html>
